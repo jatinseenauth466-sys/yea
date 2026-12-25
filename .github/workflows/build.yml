@@ -8,14 +8,13 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 25
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: 8.12.1
+          gradle-version: 9.9.4
       - run: gradle build
-        working-directory: itemstockhud
+        working-directory: itemstockhud26
       - uses: actions/upload-artifact@v4
         with:
-          name: itemstockhud-jar
-          path: itemstockhud/build/libs/itemstockhud-1.0.0.jar
-          
+          name: itemstockhud-26.4.1-jar
+          path: itemstockhud26/build/libs/itemstockhud-1.1.0.jar
