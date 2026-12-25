@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "itemstockhud",
+  "version": "${version}",
+  "name": "ItemStockHUD",
+  "description": "A client-side stock terminal HUD driven by in-game pay messages.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.itemstockhud.ItemStockHudClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
